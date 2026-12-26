@@ -27,7 +27,6 @@
   <text x="28" y="120" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#8b949e">Informatics Engineering · UIN Maulana Malik Ibrahim Malang</text>
 
   <!-- Status Line -->
-  <circle cx="34" cy="151" r="4.5" fill="#3fb950"/>
   <text x="48" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7ee787">open to internships &amp; junior engineering roles</text>
 
   <!-- Right Code Snippet Card -->
